@@ -1,0 +1,40 @@
+{
+    "name": "stijnhau/rich-text-bundle",
+    "description": "One set of rich text rules for Symfony apps: which HTML a post or a page may hold and how long it may be, enforced by a sanitizer and offered by the editor.",
+    "keywords": ["symfony", "bundle", "rich text", "html", "sanitizer", "tinymce"],
+    "homepage": "https://github.com/stijnhau/rich-text-bundle",
+    "type": "symfony-bundle",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.4",
+        "symfony/config": "^8.1",
+        "symfony/dependency-injection": "^8.1",
+        "symfony/framework-bundle": "^8.1",
+        "symfony/html-sanitizer": "^8.1",
+        "symfony/http-kernel": "^8.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^13.4",
+        "symfony/asset-mapper": "^8.1",
+        "symfony/form": "^8.1",
+        "symfony/twig-bundle": "^8.1",
+        "symfony/yaml": "^8.1"
+    },
+    "conflict": {
+        "stijnhau/forum-bundle": "<0.1.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "Stijnhau\\RichTextBundle\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Stijnhau\\RichTextBundle\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
